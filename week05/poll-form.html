@@ -5,32 +5,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WDD 130 | HTML Poll Form</title>
+
+    <!-- Link to the external stylesheet that controls layout, spacing ,color, and typography -->
     <link rel="stylesheet" href="styles/poll-form.css">
 </head>
 
 <body>
+
+    <!--Top banner area containing the main page title-->
     <header>
         <h1>WDD 130 | HTML Form - User Poll </h1>
     </header>
     <main>
         <form>
+
+            <!--First group of fields: collects basic contact details from the user -->
             <fieldset>
                 <legend>Contact Information</legend>
 
-                <div class="form-item label-narrow">
-                    <label for="useremail">Email:</label>
-                    <input type="email" id="useremail" name="useremail" required>
-                </div>
-
+                <!--Narrow-label grid row for full name (required text input)-->
                 <div class="form-item label-narrow">
                     <label for="fullname">Full Name:</label>
-                    <input type="text" id="fullname" name="Full Name" required>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+
+                <!--Narrow-label grid row for email address (required email input)-->
+                <div class="form-item label-narrow">
+                    <label for="usermail">Email:</label>
+                    <input type="email" id="usermail" name="usermail" required>
                 </div>
             </fieldset>
 
+            <!--Second group of fields: Collects poll answers-->
             <fieldset>
                 <legend>Questions</legend>
 
+                <!-- Wide-label grid row for selecting a favorite browser from a dropdown -->
                 <div class="form-item label-narrow">
                     <label for="browser">What is your favorite internet browser?</label>
                     <select id="browser" name="browser">
@@ -43,11 +53,13 @@
                         <option value="other">Other</option>
                     </select>
                 </div>
+                <!-- Wide-label grid row for yes/no check question -->
                 <div class="form-item label-narrow">
                     <label for="pet">Do you have a household pet?</label>
                     <input type="checkbox" id="pet" name="pet">
                 </div>
 
+                <!-- Standard grid row multi-line text respond with example placeholder text -->
                 <div class="form-item">
                     <label for="places">List the places you have lived.</label>
                     <textarea id="places" name="places" rows="4"
@@ -55,10 +67,12 @@
                 </div>
             </fieldset>
 
+            <!--Submits the formdata when clicked-->
             <button type="submit">Submit Poll</button>
         </form>
     </main>
 
+    <!-- Bottom page note with copyright and course details -->
     <footer>
         <p>&copy;2026 | HTML Form - User Poll | WDD 130</p>
     </footer>

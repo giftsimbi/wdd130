@@ -1,9 +1,11 @@
+/* Reset default browser spacing and include padding/borders inside element widths */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Set base typography , text color, background, and comfortable line spacing for the page */
 body {
     font-family: Merriweather, Georgia, serif;
     font-family: 1.2rem;
@@ -13,19 +15,24 @@ body {
 }
 
 header {
+    /* Centre the header within the same max-width as the form and add side breathing room */
     margin: 1rem auto;
     width: 100%;
     max-width: 650px;
     padding: 0 1rem;
 }
 
+/* Style the main page heading */
 h1 {
     font-size: 1.5rem;
     color: navy;
     text-align: center;
 }
 
-form {
+/**/
+Centre the form card,
+give it a subtle border and light background,
+and stack children as a grid form {
     width: 100%;
     max-width: 650px;
     margin: 0 auto;
@@ -36,6 +43,7 @@ form {
     display: grid;
 }
 
+/* Group related fields in a grid with spacing between rows and inside the box */
 fieldset {
     display: grid;
     gap: 0.75rem;
@@ -44,12 +52,14 @@ fieldset {
     padding: 1rem;
 }
 
+/*Style each fieldset title */
 legend {
     padding: 0.5rem;
     color: navy;
     font-size: 1.3rem;
 }
 
+/* Use a clean sans-serif font across all from controls and labels */
 label,
 input,
 button,
@@ -58,11 +68,13 @@ textarea {
     font-family: Roboto, Arial, sans-serif;
 }
 
+/* Right-align labels and add space before the form control next to them */
 label {
     text-align: right;
     padding-right: 1rem;
 }
 
+/* Add inner padding and readable text size to text inputs, dropdowns, and textareas */
 input,
 select,
 textarea {
@@ -70,12 +82,14 @@ textarea {
     font-size: 1.1rem;
 }
 
+/* Make the pet checkbox larger and align it neatly along the bottom baseline */
 input [type="checkbox"] {
     width: 22px;
     height: 22px;
     vertical-align: bottom;
 }
 
+/*Style the submit button with high contrast, rounded corners, and a pointer cursor */
 button {
     margin: 1rem;
     background-color: navy;
@@ -87,11 +101,13 @@ button {
     cursor: pointer;
 }
 
+/* Give visual feedback when hovering with a mouse or focusing with the keyboard */
 button:hover,
 button:focus-visible {
     background-color: darkgreen;
 }
 
+/* Style and centre the footer below the form with a top divider line */
 footer {
     margin: 1rem auto 0;
     width: 100%;
@@ -103,16 +119,19 @@ footer {
     padding: 1rem 0;
 }
 
+/* Turn each label + field wrapper into a grip row vertically centered items */
 .form-item {
     display: grid;
     align-items: center;
 }
 
+/* Give narrow label 1 fraction and input 2 fraction so input have plenty of room */
 .label-narrow {
     grid-template-columns: 1fr 2fr;
     margin: 0.25rem 0;
 }
 
+/* Give questions labels 3 fractions and controls 1 fraction (for dropdown & checkbox)*/
 .label-wide {
     grid-template-columns: 3fr 1fr;
     margin: 0, 5rem 0;
